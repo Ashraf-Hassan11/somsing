@@ -1,0 +1,27 @@
+{
+  "name": "sign-language-dictionary",
+  "version": "1.0.0",
+  "description": "A full-stack sign language dictionary application",
+  "main": "server/server.js",
+  "scripts": {
+    "install-client": "cd client && npm install",
+    "install-server": "cd server && npm install",
+    "install": "npm run install-client && npm run install-server",
+    "start-client": "cd client && npm run dev",
+    "start-server": "cd server && npm start",
+    "start": "concurrently \"npm run start-server\" \"npm run start-client\"",
+    "build-client": "cd client && npm run build",
+    "build-server": "echo \"No build step for server\"",
+    "build": "npm run build-client && npm run build-server"
+  },
+  "keywords": [
+    "react",
+    "node",
+    "sign-language"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
